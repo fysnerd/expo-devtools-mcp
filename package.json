@@ -1,0 +1,32 @@
+{
+  "name": "expo-devtools-mcp-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP server for debugging Expo/React Native apps with AI assistants",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspace=packages/mcp-server",
+    "test": "npm test --workspaces --if-present"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fysnerd/expo-devtools-mcp.git"
+  },
+  "keywords": [
+    "expo",
+    "react-native",
+    "mcp",
+    "devtools",
+    "claude",
+    "debugging"
+  ],
+  "author": "fysnerd",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/fysnerd/expo-devtools-mcp/issues"
+  },
+  "homepage": "https://github.com/fysnerd/expo-devtools-mcp#readme"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "expo-devtools-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for debugging Expo/React Native apps with Claude Code",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "expo-devtools-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "expo",
+    "react-native",
+    "mcp",
+    "devtools",
+    "claude",
+    "debugging",
+    "model-context-protocol"
+  ],
+  "author": "fysnerd",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fysnerd/expo-devtools-mcp.git",
+    "directory": "packages/mcp-server"
+  },
+  "bugs": {
+    "url": "https://github.com/fysnerd/expo-devtools-mcp/issues"
+  },
+  "homepage": "https://github.com/fysnerd/expo-devtools-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
